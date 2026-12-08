@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: testing2
+  description: Scaffolded by Harness IDP finastra_poc
+spec:
+  type: service
+  owner: platform-team
+  lifecycle: experimental
